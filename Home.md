@@ -1,0 +1,5 @@
+其他发行版
+
+如果您在使用Debian Wheezy或者任何比其更新的64位Linux发行版，下载Releases页面的AppImage文件，终端下chmod a+x或者用文件管理器给予可执行权限，以后即可随时双击运行。
+
+如果您已经在维护其他发行版的源，请开issue提交到这个Wiki页面。
